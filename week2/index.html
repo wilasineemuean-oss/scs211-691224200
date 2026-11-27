@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แนะนำตัว - น.ส.วิลาสินี เหมือนโพธิ์ทอง</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .profile-card {
+            background-color: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            max-width: 420px;
+            width: 100%;
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .profile-card:hover {
+            transform: translateY(-5px);
+        }
+        .header-banner {
+            background: linear-gradient(90deg, #9b2267, #4a154b);
+            height: 110px;
+        }
+        .profile-img-container {
+            margin-top: -75px;
+            display: flex;
+            justify-content: center;
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top;
+            border: 5px solid #ffffff;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            background-color: #e2e8f0;
+        }
+        .card-body {
+            padding: 20px 30px 30px;
+        }
+        h1 {
+            margin: 10px 0 5px;
+            font-size: 22px;
+            color: #1a1a2e;
+            font-weight: 600;
+        }
+        .student-id {
+            display: inline-block;
+            background-color: #f3e8ff;
+            color: #7e22ce;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        .info-box {
+            background-color: #f8fafc;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: left;
+            border-left: 4px solid #9b2267;
+        }
+        .info-item {
+            margin: 8px 0;
+            font-size: 15px;
+            color: #475569;
+        }
+        .info-item strong {
+            color: #1e293b;
+            display: block;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="header-banner"></div>
+        
+        <div class="profile-img-container">
+            <!-- ตรวจสอบให้แน่ใจว่าไฟล์รูปภาพ 14390.jpg อยู่ในโฟลเดอร์เดียวกันกับไฟล์ HTML นี้ -->
+            <img src="14390.jpg" alt="รูปโปรไฟล์ น.ส.วิลาสินี เหมือนโพธิ์ทอง" class="profile-img">
+        </div>
+
+        <div class="card-body">
+            <h1>น.ส.วิลาสินี เหมือนโพธิ์ทอง</h1>
+            <div class="student-id">รหัสนักศึกษา: 69122420033</div>
+
+            <div class="info-box">
+                <div class="info-item">
+                    <strong>คณะ</strong>
+                    คณะวิทยาศาสตร์และเทคโนโลยี
+                </div>
+                <div class="info-item">
+                    <strong>สาขาวิชา</strong>
+                    วิทยาการคอมพิวเตอร์ (Computer Science)
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
